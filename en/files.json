@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "cube-of-space",
+    "name": "Cube of Space • Printable",
+    "src": "/files/cube-of-space-net-preview.jpg",
+    "section": "Symbols",
+    "downloads": [
+      {
+        "label": "Download A4",
+        "src": "/files/cube-of-space-net-a4.pdf"
+      },
+      {
+        "label": "Download US Letter",
+        "src": "/files/cube-of-space-net-letter.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "tree-of-life",
+    "name": "Tree of Life • Poster",
+    "src": "/files/tree-of-life.jpg",
+    "section": "Symbols"
+  },
+  {
+    "slug": "major-arcana-images-traditional",
+    "name": "Major Arcana Images • Traditional",
+    "src": "/files/major-arcana-images-traditional.zip",
+    "section": "Tarot",
+    "tableau": "traditional",
+    "downloads": [
+      {
+        "label": "Download ZIP",
+        "src": "/files/major-arcana-images-traditional.zip"
+      }
+    ]
+  },
+  {
+    "slug": "major-arcana-images-modern",
+    "name": "Major Arcana Images • Modern",
+    "src": "/files/major-arcana-images-modern.zip",
+    "section": "Tarot",
+    "tableau": "modern",
+    "downloads": [
+      {
+        "label": "Download ZIP",
+        "src": "/files/major-arcana-images-modern.zip"
+      }
+    ]
+  },
+  {
+    "slug": "wallpaper-traditional",
+    "name": "Wallpaper • Traditional",
+    "src": "/files/wallpaper-traditional.jpg",
+    "section": "Wallpaper",
+    "rounded": false
+  },
+  {
+    "slug": "wallpaper-modern",
+    "name": "Wallpaper • Modern",
+    "src": "/files/wallpaper-modern.jpg",
+    "section": "Wallpaper",
+    "rounded": false
+  },
+  {
+    "slug": "dissertation-thirty-two-paths",
+    "name": "A Dissertation Concerning the Thirty-Two Paths of Wisdom",
+    "src": "/files/dissertation.pdf",
+    "section": "Archive",
+    "direct": true,
+    "date": "1919"
+  },
+  {
+    "slug": "gematria-notebook",
+    "name": "The Gematria Notebook of Paul Foster Case",
+    "src": "/files/gematria-notebook.pdf",
+    "section": "Archive",
+    "direct": true
+  },
+  {
+    "slug": "lesser-ritual-of-the-pentagram",
+    "name": "Lesser Ritual of the Pentagram",
+    "src": "/files/lrp.jpg",
+    "section": "Archive",
+    "direct": true
+  },
+  {
+    "slug": "life-power",
+    "name": "The Life Power",
+    "src": "/files/life-power.pdf",
+    "section": "Archive",
+    "direct": true,
+    "date": "1922-12"
+  },
+  {
+    "slug": "true-and-invisible-rosicrucian-order-1927",
+    "name": "The True and Invisible Rosicrucian Order",
+    "src": "/files/true-and-invisible-1927.pdf",
+    "section": "Archive",
+    "direct": true,
+    "date": "1927"
+  },
+  {
+    "slug": "correlation-of-sound-and-color-1931",
+    "name": "Correlation of Sound and Color",
+    "src": "/files/correlation-1931.pdf",
+    "section": "Archive",
+    "direct": true,
+    "date": "1931"
+  },
+  {
+    "slug": "tarot-back",
+    "name": "Tarot Back",
+    "src": "/files/tarot-back.jpg",
+    "section": "Archive",
+    "direct": true
+  }
+]
