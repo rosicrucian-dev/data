@@ -543,6 +543,7 @@ export const GematriaWordSchema = z.object({
 // A gematria number, listed BY SOURCE (nothing merged across sources):
 //   - `notes` — number-keyed prose blocks, keyed by source id (Paul Case).
 //   - `words` — word lists, keyed by source id (Crowley, Strong's).
+//   - `sharded` — note sources whose text for the number is in a shard file.
 // Source ids and render order come from src/content/data/gematria-sources.ts.
 export const GematriaNumberEntrySchema = z.object({
   // The number's own Qabalistic note (e.g. "The Mystic Number of Chokmah"),
@@ -552,6 +553,9 @@ export const GematriaNumberEntrySchema = z.object({
   notes: z.record(z.string(), z.string()).optional(),
   // Word lists, keyed by source id → words at this value.
   words: z.record(z.string(), z.array(GematriaWordSchema)).optional(),
+  // The `sharded` note sources (gematria-sources.ts) that have text for this
+  // number, served in their own files rather than here.
+  sharded: z.array(z.string()).optional(),
 })
 
 export const GematriaWordsSchema = z.record(
