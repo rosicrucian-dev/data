@@ -1,13 +1,13 @@
 [
   {
-    "tarot": "Wands (Scepters)",
+    "tarot": "Wands",
     "playingCard": "Clubs",
     "world": "Atziluth",
     "element": "Fire",
     "letter": "Yod"
   },
   {
-    "tarot": "Cups (Chalices)",
+    "tarot": "Cups",
     "playingCard": "Hearts",
     "world": "Briah",
     "element": "Water",
@@ -21,7 +21,7 @@
     "letter": "Vav"
   },
   {
-    "tarot": "Pentacles (Coins)",
+    "tarot": "Pentacles",
     "playingCard": "Diamonds",
     "world": "Assiah",
     "element": "Earth",
