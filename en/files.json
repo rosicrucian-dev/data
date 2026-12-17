@@ -108,6 +108,14 @@
     "date": "1931"
   },
   {
+    "slug": "inner-journey",
+    "name": "The Inner Journey Newsletters of Joseph Nolen",
+    "src": "/files/inner-journey.pdf",
+    "section": "Archive",
+    "direct": true,
+    "date": "1991"
+  },
+  {
     "slug": "tarot-back",
     "name": "Tarot Back",
     "src": "/files/tarot-back.jpg",
